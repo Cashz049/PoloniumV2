@@ -26,7 +26,7 @@ if UserKey == nil or UserKey == "" then
 elseif validate() then
     print("Zugriff gewährt! Lade GUI...")
     -- Hier wird dann deine eigentliche GUI geladen
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/DEIN_NAME/REPO/main/MainGui.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Cashz049/PoloniumV2/refs/heads/main/MainGui.lua"))()
 else
     print("Ungültiger Key! Bitte erneuere deine Lizenz.")
 end
